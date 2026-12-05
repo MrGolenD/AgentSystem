@@ -1,0 +1,8 @@
+# 开启 lwip 动态本地域名表(dns_local_addhost / dns_local_removehost)
+# 对应本机 IDF v5.5.5 lwip 组件新增的配置项 LWIP_DNS_SUPPORTS_LOCAL_HOSTLIST_DYNAMIC
+CONFIG_LWIP_DNS_SUPPORTS_LOCAL_HOSTLIST_DYNAMIC=y
+
+# SNTP: 关闭启动随机延迟, 让上电后首次NTP请求立即发出(默认最多延迟5s)
+CONFIG_LWIP_SNTP_STARTUP_DELAY=n
+# SNTP: 支持3个NTP服务器(主+2备用), 避免单点不可达
+CONFIG_LWIP_SNTP_MAX_SERVERS=3

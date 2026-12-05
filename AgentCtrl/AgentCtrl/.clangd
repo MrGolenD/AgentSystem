@@ -1,0 +1,32 @@
+# clangd 配置（Keil MDK / ARMCC 工程）
+# 说明：clangd 无法读取 .uvprojx，这里手动提供与 Keil 工程一致的编译参数。
+# 注意：本文件必须放在源码目录的公共上级（即本目录）才能被 clangd 找到。
+# 若在 Keil 工程中修改了 IncludePath 或 Define，请同步更新此处。
+CompileFlags:
+  Add:
+    # 宏定义（来自 AgentCtrl.uvprojx -> C/C++ -> Define）
+    - -DUSE_HAL_DRIVER
+    - -DSTM32F405xx
+    # 头文件搜索路径（来自 AgentCtrl.uvprojx -> C/C++ -> IncludePath）
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Core/Inc
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Drivers/STM32F4xx_HAL_Driver/Inc
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Drivers/CMSIS/Include
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Middlewares/Third_Party/FreeRTOS/Source/include
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/H_APP
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/H_BSP
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/H_DRV
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/H_MID
+    # Keil RTE / CMSIS 组件目录（来自编译数据库）
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/MDK-ARM/RTE/_AgentCtrl
+    - -Id:/VsCodeProject/AgentSystem/AgentCtrl/AgentCtrl/MDK-ARM/.cmsis/include
+    # 标准 C 库头文件（stdio.h/string.h/stdlib.h 等；ARMCC 5.06 头文件兼容 clang）
+    - -isystemD:/Keil_v5/ARM/ARMCC/include
+    - -ferror-limit=0
+Diagnostics:
+  # 关闭 "头文件未被直接使用" 的 IWYU 提示（嵌入式工程常见噪声）
+  UnusedIncludes: None
+  MissingIncludes: None

@@ -1,0 +1,39 @@
+﻿Agent OK
+
+==== VOC TEST #10 ====
+BUS(before): SCL=1 SDA=1
+BUS(after9clk): SCL=1 SDA=1
+RD E1 : ack=000 val=FFFF (65535)
+sensor not responding, skip write
+==== VOC TEST END ====
+
+
+==== VOC TEST #20 ====
+BUS(before): SCL=1 SDA=1
+BUS(after9clk): SCL=1 SDA=1
+RD E1 : ack=000 val=FFFF (65535)
+sensor not responding, skip write
+==== VOC TEST END ====
+
+
+==== VOC TEST #30 ====
+BUS(before): SCL=1 SDA=1
+BUS(after9clk): SCL=1 SDA=1
+RD E1 : ack=000 val=FFFF (65535)
+sensor not responding, skip write
+==== VOC TEST END ====
+
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)
+VOC Read Error(A1)

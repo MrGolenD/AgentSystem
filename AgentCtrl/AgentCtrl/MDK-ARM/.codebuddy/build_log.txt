@@ -1,0 +1,33 @@
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'AgentCtrl'
+compiling H_DRV_VOC.c...
+..\H_DRV\H_DRV_VOC.h(19): warning:  #1295-D: Deprecated declaration H_DRV_VOC_Read - give arg types
+  void H_DRV_VOC_Read();
+../H_BSP/H_BSP_TIM.h(11): warning:  #1295-D: Deprecated declaration H_BSP_TIM_Init - give arg types
+  void H_BSP_TIM_Init();
+../H_DRV/H_DRV_Broadcast.h(9): warning:  #1295-D: Deprecated declaration H_DRV_Broadcast_Init - give arg types
+  void H_DRV_Broadcast_Init();
+../H_DRV/H_DRV_Broadcast.h(13): warning:  #1295-D: Deprecated declaration H_DRV_BroadSTA_Dete - give arg types
+  uint8_t H_DRV_BroadSTA_Dete();
+../H_DRV/H_DRV_HMI.h(12): warning:  #1295-D: Deprecated declaration H_DRV_HMI_Send_Task - give arg types
+  void H_DRV_HMI_Send_Task();
+../H_DRV/H_DRV_HMI.h(14): warning:  #1295-D: Deprecated declaration H_DRV_HMI_Receive_Handle - give arg types
+  void H_DRV_HMI_Receive_Handle();
+../H_APP/H_APP_Cloud.h(46): warning:  #1295-D: Deprecated declaration H_APP_CloudSta_Dete - give arg types
+  void H_APP_CloudSta_Dete();
+../H_APP/H_APP_Cloud.h(47): warning:  #1295-D: Deprecated declaration H_APP_CloudUpdate_Task - give arg types
+  void H_APP_CloudUpdate_Task();
+../H_APP/H_APP_Cloud.h(51): warning:  #1295-D: Deprecated declaration H_APP_CloudTime_Update - give arg types
+  void H_APP_CloudTime_Update();
+../H_MID/H_MID_INIT.h(12): warning:  #1295-D: Deprecated declaration H_MID_SysMCU_Init - give arg types
+  void H_MID_SysMCU_Init();
+../H_MID/H_MID_INIT.h(13): warning:  #1295-D: Deprecated declaration H_MID_SsyAPP_Init - give arg types
+  void H_MID_SsyAPP_Init();
+..\H_DRV\H_DRV_VOC.c(103): warning:  #1-D: last line of file ends without a newline
+  }
+..\H_DRV\H_DRV_VOC.c: 12 warnings, 0 errors
+linking...
+Program Size: Code=41716 RO-data=1244 RW-data=372 ZI-data=29476  
+FromELF: creating hex file...
+"AgentCtrl\AgentCtrl.axf" - 0 Error(s), 12 Warning(s).
+Build Time Elapsed:  00:00:02

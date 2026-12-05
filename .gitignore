@@ -1,0 +1,36 @@
+# ========== Keil MDK 编译产物 ==========
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.dep
+*.lnp
+*.sct
+*.iex
+*.htm
+*.bak
+*.uvguix.*
+*.uvoptx
+Objects/
+Listings/
+DebugConfig/
+RTE/_*
+
+# ========== ESP-IDF 编译产物 ==========
+build/
+managed_components/
+sdkconfig.old
+.cache/
+*.log
+
+# ========== 编辑器 / 系统 ==========
+.vscode/
+.idea/
+.clangd/
+.devcontainer/
+Thumbs.db
+Desktop.ini
